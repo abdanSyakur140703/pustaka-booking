@@ -1,0 +1,63 @@
+# ===============================
+# SYSTEM FILES
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# CACHE & LOG
+# ===============================
+application/cache/*
+!application/cache/index.html
+
+application/logs/*
+!application/logs/index.html
+
+# ===============================
+# SECURITY
+# ===============================
+application/config/database.php
+application/config/email.php
+.env
+
+# ===============================
+# UPLOAD FILES
+# ===============================
+assets/img/upload/*
+assets/pdf/*
+assets/materi/*
+!assets/img/upload/index.html
+!assets/pdf/index.html
+!assets/materi/index.html
+
+# ===============================
+# COMPOSER
+# ===============================
+/vendor/
+composer.lock
+
+# ===============================
+# USER GUIDE BUILD
+# ===============================
+user_guide_src/build/*
+user_guide_src/cilexer/build/*
+user_guide_src/cilexer/dist/*
+user_guide_src/cilexer/pycilexer.egg-info/*
+
+# ===============================
+# IDE / EDITOR
+# ===============================
+/nbproject/
+.idea/
+.vscode/
+
+# ===============================
+# TESTING
+# ===============================
+/tests/tests/
+tests/results/
+
+# ===============================
+# CI HTACCESS (KEEP)
+# ===============================
+!application/*/.htaccess
